@@ -22,8 +22,8 @@ Key Name | Data Type | Details
 :---:|:---:|:---
 `id` | int | not null
 `owner_id` | int | not null, foreign key
-`breed_id` | int | not null, foreign key
-`ear_type_id` | int | not null, foreign key
+`breed_id` | int | not null
+`ear_type_id` | int | not null
 `name` | str | not null
 `age` | int | not null, value: > 0
 `size` | str | not null
@@ -31,24 +31,6 @@ Key Name | Data Type | Details
 `sex` | char | not null, value: M or F
 `nature_rating` | int | not null, value: 1-10
 `price` | float | not null, value: > 0
-`created_at` | date | not null
-
-## `Breeds Collection`
-
-Key Name | Data Type | Details
-:---:|:---:|:---
-`id` | int | not null
-`name` | str | not null
-`description` | str | not null
-`created_at` | date | not null
-
-## `Ear Types Collection`
-
-Key Name | Data Type | Details
-:---:|:---:|:---
-`id` | int | not null
-`name` | str | not null
-`description` | str | not null
 `created_at` | date | not null
 
 ## `Bookings Collection`
@@ -65,12 +47,4 @@ Key Name | Data Type | Details
 `duration` | int | not null, value: > 0
 `time_stop` | date | not null
 `total_cost` | float | not null
-`created_at` | date | not null
-
-## `Status Collection`
-
-Key Name | Data Type | Details
-:---:|:---:|:---
-`id` | int | not null
-`name` | str | not null
 `created_at` | date | not null
